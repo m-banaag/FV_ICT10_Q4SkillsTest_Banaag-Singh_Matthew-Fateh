@@ -1,0 +1,82 @@
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <py-config>
+            packages = ['numpy', 'matplotlib']
+        </py-config>
+        <style>
+        body {
+            background: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .6)), url("https://wallpapers.com/images/hd/blackboard-background-2268-x-1276-eaxyg9odzdsotzk1.jpg");
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
+        }
+        .container{
+            background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5));
+            border: 1px solid gray;
+            border-radius: 10px; ;
+            background-size: cover;
+            background-position: center;
+            padding: 10px;
+        }
+        input[type="text"], input[type="number"] {
+            padding: 5px;
+            margin: 10px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+            width: 670px;
+            font-size: 20px;
+            background-color:#141519;
+            color: white;
+        }
+
+        h1{
+            font-size: 40px;
+        }
+
+        .btn{
+            width: 1000px;
+            margin: 5px;
+            padding: 7px;
+            border: 1px solid gray;
+            border-radius: 3px;
+        }
+
+        select {
+            padding: 5px;
+            margin: 10px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+            width: 670px;
+            font-size: 20px;
+            background-color:#141519;
+            color: white;
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="container">
+        <form>
+            <label for="day-select">Select Day</label><br>
+            <select id="day-select">
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+            </select><br>
+            <input type="number" id="absences" placeholder="Enter absences..." autocomplete="off"/><br>
+            <input type="button" class="btn" py-click="submit_attendance" value="Submit">
+        </form>
+        <div id="output" style="color: blue; font-size: xx large"></div>
+        <py-script src="main.py"></py-script>
+        </div>
+    </body>
+</html>
